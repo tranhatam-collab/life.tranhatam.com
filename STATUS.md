@@ -3,7 +3,7 @@
 **Surface:** `life.tranhatam.com`  
 **Role:** Local-first integrity recorder (single static HTML)  
 **Updated:** 2026-11-30  
-**Verdict:** LICH30 **máy** audit — cổng local **ĐÓNG** trên nhánh `cursor/lich30-e2e-audit-life-24c4`; production vẫn baseline `main@a493782` (byte-identical tới tree cũ). **Không self-GO / không deploy / không đụng secrets** trong vòng LICH30.
+**Verdict:** LICH30 **máy** audit — cổng local **ĐÓNG** trên `cursor/lich30-e2e-audit-life-24c4@a1e2a0a` (`node scripts/machine-gate.mjs` 29/29); production vẫn baseline `main@a493782` (byte-identical tới tree cũ tại 2026-11-30T19:33Z). **Không self-GO / không deploy / không đụng secrets** trong vòng LICH30.
 
 **Baseline đang chạy production:** `main@a493782` — Cloudflare front (`server: cloudflare`), `https://life.tranhatam.com/` HTTP 200, body sha256 `961e1fe6b27d…1116990` **trùng** repo `index.html` tại audit time (2026-11-30T19:33Z).  
 **www:** `https://www.life.tranhatam.com/` → 200.  
