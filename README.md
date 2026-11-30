@@ -20,4 +20,10 @@ record digital events, generate integrity hashes, and export verifiable data pac
 - Long-term integrity archives
 
 ## Status
-Stable – v1.0.0
+Stable – v1.0.1 (see `STATUS.md` for LICH30 machine-gate evidence)
+
+## Machine gates
+```bash
+npm run gate          # local only
+npm run gate:live     # local + read-only production probes
+```

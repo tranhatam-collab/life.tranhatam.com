@@ -1,0 +1,13 @@
+{
+  "name": "life.tranhatam.com",
+  "private": true,
+  "version": "1.0.1",
+  "description": "Life Integrity Systems — local-first static integrity recorder",
+  "scripts": {
+    "gate": "node scripts/machine-gate.mjs",
+    "gate:live": "LICH30_LIVE=1 node scripts/machine-gate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
